@@ -1,0 +1,10 @@
+name_list = ["小a","小h","小w","小p","小n"]
+name_list.insert(1,'67')
+name_list.insert(3,"67")
+name_list.insert(5,'59')
+name_list.insert(7,'90')
+name_list.insert(9,'76')
+print("学生成绩列表：")
+
+for name in name_list:
+    print(name)
